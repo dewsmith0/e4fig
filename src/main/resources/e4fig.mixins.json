@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "io.github.dewsmith0.e4fig.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [],
+  "mixins": [
+    "ConfigsMixin",
+    "FiguraAPIManagerMixin",
+    "FiguraDocsManagerMixin",
+    "FiguraGlobalsDocsMixin",
+    "QuiclimeSessionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

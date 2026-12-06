@@ -1,0 +1,10 @@
+{
+    "figura.config.e4fig": "E4Fig",
+    "figura.config.e4fig.tooltip": "e4mc API for Figura",
+    "figura.config.e4fig_enabled": "Enable e4fig API",
+    "figura.config.e4fig_enabled.tooltip": "Whether the e4fig global should be added (on host).",
+    "figura.docs.globals.e4fig": "The global instance of E4FigAPI",
+    "figura.docs.e4fig": "e4mc API for Figura",
+    "figura.docs.e4fig.get_server_address": "Gets the current published e4mc server address\nReturns nil if the world isn't opened with e4mc",
+    "figura.docs.e4fig.get_session_state": "Gets the current e4mc session state\nSTARTED - when a session is active\nSTOPPED - when there is no active session\nSTARTING - when a session is starting\nUNHEALTHY - when an error occurred in e4mc\nSTOPPING - when the session is stopping"
+}

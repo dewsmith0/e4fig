@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "mixins": [
+    "e4fig.mixins.json"
+  ],
+  "icon": "assets/e4fig/icon.png",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contributors": [],
+  "contact": {
+    "sources": "https://example.com"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.dewsmith0.e4fig.loaders.FabricEntrypoint"
+    ]
+  },
+  "depends": {
+    "fabric": "*",
+    "minecraft": "1.21.4",
+    "figura": "*",
+    "e4mc": "6.2.3"
+  }
+}
